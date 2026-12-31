@@ -1,0 +1,12 @@
+{
+  "name": "skill-garden",
+  "description": "Reusable Claude Code skills for daily development work",
+  "owner": { "name": "Michael Siddiqi" },
+  "plugins": [
+    {
+      "name": "skill-garden",
+      "source": "./",
+      "description": "19 skills for building, reviewing, debugging and writing things up"
+    }
+  ]
+}
