@@ -25,7 +25,7 @@ Når du lager en spec fra en tråd er målet å destillere en rotete diskusjon t
 
 ### 4. Lever resultatet
 - Presenter specen for brukeren for gjennomlesning
-- Hvis brukeren ønsker den publisert et sted (f.eks. Notion), bruk `write-doc-to-notion`-skillen for å finne riktig sted og publisere
+- Hvis brukeren ønsker den publisert et sted (f.eks. Notion), bruk `sg-write-doc-to-notion`-skillen for å finne riktig sted og publisere
 
 ## Tone
 
