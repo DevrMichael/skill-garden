@@ -1,6 +1,16 @@
 # Skill Garden 🌱
 
-19 reusable Claude Code skills. Open this repo in Claude Code, type `/sg-` to see them all.
+19 reusable Claude Code skills for my daily development work: building, reviewing, debugging and writing things up. Most of the skill instructions are written in Norwegian.
+
+## Use them
+
+Open this repo in Claude Code and type `/sg-` to see them all.
+
+To use a skill in your own projects, copy its folder into `~/.claude/skills/`:
+
+```bash
+cp -r .claude/skills/sg-review-code ~/.claude/skills/
+```
 
 ## Skills
 

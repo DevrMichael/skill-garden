@@ -1,6 +1,6 @@
 ---
 name: sg-implement
-description: Implementer kode basert på en gitt oppgave, test-først (TDD), med typechecking underveis. Bruk denne skillen når brukeren ber om å bygge ny funksjonalitet. Skriver minst mulig kode av høy kvalitet som løser oppgaven, kjører deretter review-code-skillen og går tilbake og fikser det som må fikses til reviewen består.
+description: Implementer kode basert på en gitt oppgave, test-først (TDD), med typechecking underveis. Bruk denne skillen når brukeren ber om å bygge ny funksjonalitet. Skriver minst mulig kode av høy kvalitet som løser oppgaven, kjører deretter sg-review-code-skillen og går tilbake og fikser det som må fikses til reviewen består.
 ---
 
 # Implement
@@ -27,7 +27,7 @@ Når du implementerer ny funksjonalitet er målet å skrive den minste mengden k
 - Fiks typefeil før du går videre til neste steg
 
 ### 5. Kjør review-code
-- Når implementasjonen er ferdig, kjør `review-code`-skillen på endringene dine
+- Når implementasjonen er ferdig, kjør `sg-review-code`-skillen på endringene dine
 - Hvis den ikke består: gå tilbake, fiks det som er flagget, og kjør review på nytt
 - Gjenta til reviewen består
 
